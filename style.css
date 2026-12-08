@@ -46,7 +46,7 @@ h2{font:700 clamp(30px,5vw,48px)/1.05 var(--d);letter-spacing:-.03em;margin:0 0 
 
 .thesis{max-width:760px}.thesis p{font:500 clamp(21px,2.8vw,27px)/1.4 var(--d);letter-spacing:-.015em;color:var(--ink);margin:0 0 18px}.thesis p.end{font-weight:800;color:var(--violet);font-size:clamp(26px,3.6vw,38px);letter-spacing:-.03em;line-height:1.15}
 .who{display:grid;gap:26px}.portrait{width:100%;max-width:340px;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:18px;display:block;background:var(--line)}
-@media(min-width:700px){.who{grid-template-columns:260px 1fr;align-items:start}.portrait{max-width:260px}}
+@media(min-width:700px){.who{grid-template-columns:300px 1fr;gap:44px;align-items:start}.portrait{max-width:300px}}
 .hurts{list-style:none;margin:0;padding:0;max-width:760px}
 .hurts li{font:500 clamp(21px,3vw,28px)/1.25 var(--d);letter-spacing:-.015em;padding:18px 0;border-top:1px solid var(--line);display:flex;gap:16px;align-items:baseline}
 .hurts li:last-child{border-bottom:1px solid var(--line)}
@@ -92,8 +92,8 @@ h2{font:700 clamp(30px,5vw,48px)/1.05 var(--d);letter-spacing:-.03em;margin:0 0 
 .more{display:inline-block;margin-top:20px;font:600 17px var(--d);color:var(--violet)}
 .else{margin-top:22px;color:var(--mute);font-size:17px}
 
-.about{display:grid;gap:34px}
-.about p{margin:0 0 16px;max-width:34em}
+.about{display:grid;gap:44px}
+.about p{margin:0 0 16px;max-width:38em}
 .beliefs{list-style:none;padding:0;margin:0}
 .beliefs li{padding:18px 0;border-top:1px solid var(--line)}
 .beliefs li:last-child{border-bottom:1px solid var(--line)}
@@ -104,7 +104,8 @@ h2{font:700 clamp(30px,5vw,48px)/1.05 var(--d);letter-spacing:-.03em;margin:0 0 
 .timeline li:last-child{border-bottom:1px solid var(--line)}
 .timeline .when{font:500 14px/1.7 var(--d);color:var(--mute)}
 .timeline b{font-family:var(--d);color:var(--ink)}
-@media(min-width:1000px){.about{grid-template-columns:1.35fr 1fr;gap:64px}}
+@media(min-width:700px){.beliefs{display:grid;grid-template-columns:1fr 1fr;gap:0 40px}.beliefs li:last-child{border-bottom:0}.beliefs li:nth-last-child(2){border-bottom:1px solid var(--line)}}
+@media(min-width:1000px){.beliefs{grid-template-columns:repeat(4,1fr);gap:0 28px}.beliefs li{border-top:2px solid var(--ink);padding:18px 0 0}.beliefs li:nth-last-child(2),.beliefs li:last-child{border-bottom:0}}
 
 .cta{margin-top:84px;padding:72px 0 76px;background:var(--violet);color:#fff}
 .cta h2{color:#fff;max-width:14ch}

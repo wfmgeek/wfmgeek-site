@@ -82,7 +82,7 @@ h2{font:700 clamp(30px,5vw,48px)/1.05 var(--d);letter-spacing:-.03em;margin:0 0 
 .cards{display:grid;gap:16px}
 .cards blockquote{background:var(--ink2);border:1px solid #3b33a6;border-radius:18px;padding:26px 26px 24px}
 .cards p{font:400 18px/1.55 var(--s);color:#ece9ff}
-@media(min-width:760px){.cards{grid-template-columns:1fr 1fr}.cards blockquote:last-child{grid-column:1/-1}}
+@media(min-width:760px){.cards{grid-template-columns:1fr 1fr}}
 
 .row{display:flex;justify-content:space-between;gap:18px;align-items:baseline;padding:22px 0;border-top:1px solid var(--line);text-decoration:none;color:var(--ink);transition:color .15s}
 .row:last-of-type{border-bottom:1px solid var(--line)}

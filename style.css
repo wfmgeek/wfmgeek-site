@@ -25,7 +25,7 @@ nav .links .pill:hover{background:var(--mint);color:var(--ink)}
 
 /* hero */
 .hero{padding-bottom:56px;overflow:hidden}
-.hero h1{font:800 clamp(46px,10.4vw,112px)/.95 var(--d);letter-spacing:-.04em;margin:44px 0 22px;max-width:11.5ch}
+.hero h1{font:800 clamp(42px,9vw,96px)/.97 var(--d);letter-spacing:-.04em;margin:44px 0 22px;max-width:16ch;text-wrap:balance}
 .hero .lead{font:400 clamp(19px,2.4vw,23px)/1.5 var(--s);color:var(--lav);max-width:34em;margin:0 0 30px}
 .btn{display:inline-block;font:600 17px/1 var(--d);padding:16px 24px;border-radius:99px;text-decoration:none;margin:0 10px 12px 0;transition:transform .15s,background .15s}
 .btn.main{background:var(--coral);color:#fff}
@@ -44,6 +44,9 @@ section{padding:76px 0 0}
 h2{font:700 clamp(30px,5vw,48px)/1.05 var(--d);letter-spacing:-.03em;margin:0 0 30px;max-width:16ch;color:var(--ink)}
 .sub{color:var(--mute);margin:-14px 0 30px;max-width:36em}
 
+.thesis{max-width:760px}.thesis p{font:500 clamp(21px,2.8vw,27px)/1.4 var(--d);letter-spacing:-.015em;color:var(--ink);margin:0 0 18px}.thesis p.end{font-weight:800;color:var(--violet);font-size:clamp(26px,3.6vw,38px);letter-spacing:-.03em;line-height:1.15}
+.who{display:grid;gap:26px}.portrait{width:100%;max-width:340px;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:18px;display:block;background:var(--line)}
+@media(min-width:700px){.who{grid-template-columns:260px 1fr;align-items:start}.portrait{max-width:260px}}
 .hurts{list-style:none;margin:0;padding:0;max-width:760px}
 .hurts li{font:500 clamp(21px,3vw,28px)/1.25 var(--d);letter-spacing:-.015em;padding:18px 0;border-top:1px solid var(--line);display:flex;gap:16px;align-items:baseline}
 .hurts li:last-child{border-bottom:1px solid var(--line)}
@@ -95,7 +98,7 @@ h2{font:700 clamp(30px,5vw,48px)/1.05 var(--d);letter-spacing:-.03em;margin:0 0 
 .timeline li:last-child{border-bottom:1px solid var(--line)}
 .timeline .when{font:500 14px/1.7 var(--d);color:var(--mute)}
 .timeline b{font-family:var(--d);color:var(--ink)}
-@media(min-width:900px){.about{grid-template-columns:1fr 1fr;gap:64px}}
+@media(min-width:1000px){.about{grid-template-columns:1.35fr 1fr;gap:64px}}
 
 .cta{margin-top:84px;padding:72px 0 76px;background:var(--violet);color:#fff}
 .cta h2{color:#fff;max-width:14ch}

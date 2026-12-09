@@ -1,0 +1,57 @@
+/* WFM Geek Toolbox: extends style.css */
+.tool{display:grid;gap:20px;margin-top:6px}
+@media(min-width:900px){.tool{grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);align-items:start}.tool .res{position:sticky;top:20px}}
+.tool .card{background:#fff;border:1.5px solid var(--line);border-radius:22px;padding:26px}
+.tool .res{background:var(--ink);color:#fff;border-color:var(--ink)}
+.fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 18px}
+@media(max-width:440px){.fields{grid-template-columns:1fr}}
+.fields label{display:block;font:500 15px/1.3 var(--d);color:var(--mute);margin-bottom:6px}
+.fields input,.fields select{width:100%;font:500 17px var(--d);color:var(--ink);background:var(--paper);border:1.5px solid var(--line);border-radius:12px;padding:11px 13px;min-height:48px}
+.fields input:focus,.fields select:focus{outline:3px solid var(--violet);outline-offset:1px;border-color:var(--violet)}
+.fields .full{grid-column:1/-1}
+.fields [hidden]{display:none}
+.err{min-height:1.5em;margin:14px 0 0;font:500 15px/1.4 var(--d);color:#c4361b}
+.tbtn{font:600 15px/1 var(--d);color:var(--ink);background:none;border:1.5px solid var(--line);border-radius:99px;padding:12px 18px;cursor:pointer;margin-top:6px}
+.tbtn:hover{border-color:var(--violet)}
+.bad .res .big b{opacity:.35}
+.big{display:flex;flex-wrap:wrap;gap:14px 34px;align-items:end}
+.big b{display:block;font:800 clamp(56px,8vw,84px)/.95 var(--d);letter-spacing:-.04em;color:var(--mint);font-variant-numeric:tabular-nums}
+.big .alt2 b{color:#fff}
+.big span{display:block;margin-top:6px;font:500 15px/1.3 var(--d);color:var(--lav)}
+.kp{display:grid;grid-template-columns:repeat(auto-fit,minmax(8.5em,1fr));gap:14px;margin:24px 0 20px}
+.kp div{border-top:1px solid #3b33a6;padding-top:10px}
+.kp b{display:block;font:700 23px/1.2 var(--d);white-space:nowrap}
+.kp span{display:block;font:500 14px/1.3 var(--d);color:var(--lav)}
+.bars{display:grid;gap:6px}
+.bar{display:grid;grid-template-columns:5em minmax(0,1fr) 3.8em;gap:10px;align-items:center;font:500 14px var(--d);color:var(--lav)}
+.bar .t{height:14px;border-radius:5px;background:#2a2380;overflow:hidden}
+.bar .t i{display:block;height:100%;border-radius:5px;background:#8f89e8}
+.bar.ok .t i{background:var(--mint)}
+.bar.pick{color:#fff;font-weight:700}
+.bar span:last-child{text-align:right;font-variant-numeric:tabular-nums}
+.split{display:flex;height:22px;border-radius:8px;overflow:hidden;background:#2a2380;margin:4px 0 8px}
+.split i{display:block;height:100%}
+.key{display:flex;flex-wrap:wrap;gap:6px 18px;font:500 14px var(--d);color:var(--lav)}
+.key i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.read{margin:18px 0 0;font-size:17px;line-height:1.55;color:#ece9ff}
+.explain{max-width:760px;margin-top:48px}
+.explain h2{font-size:clamp(26px,3.4vw,34px);margin:36px 0 12px;max-width:none}
+.explain p,.explain li{font-size:18px;line-height:1.7}
+.explain code{font:500 16px/1.6 var(--d);background:#e8e5ff;color:#2a20a8;padding:2px 7px;border-radius:6px}
+.explain details{border-top:1px solid var(--line);padding:14px 0}
+.explain summary{cursor:pointer;font:600 19px var(--d);color:var(--ink)}
+.tgrid{display:grid;gap:18px}
+@media(min-width:760px){.tgrid{grid-template-columns:repeat(3,1fr)}}
+.tcard{display:flex;flex-direction:column;gap:10px;background:#fff;border:1.5px solid var(--line);border-top:6px solid var(--violet);border-radius:22px;padding:26px;text-decoration:none;color:var(--ink);transition:transform .18s,border-color .18s}
+.tcard:nth-child(2){border-top-color:var(--coral)}.tcard:nth-child(3){border-top-color:var(--mint)}
+.tcard:hover{transform:translateY(-3px);border-color:var(--violet)}
+.tcard h3{font:700 26px/1.1 var(--d);letter-spacing:-.025em;margin:0}
+.tcard p{margin:0;color:var(--mute);font-size:17px;line-height:1.55}
+.tcard span{margin-top:auto;padding-top:6px;font:600 16px var(--d);color:var(--violet)}
+.toolbox-band{background:var(--ink);color:#fff;margin-top:80px;padding:64px 0 70px}
+.toolbox-band h2{color:#fff}
+.toolbox-band .sub{color:var(--lav)}
+.toolbox-band .tcard{background:var(--ink2);border-color:#3b33a6;color:#fff}
+.toolbox-band .tcard p{color:var(--lav)}
+.toolbox-band .tcard span{color:var(--mint)}
+@media(prefers-reduced-motion:reduce){.tcard{transition:none}}

@@ -1,6 +1,6 @@
 (function(){
 var svg=document.getElementById('flow');if(!svg)return;
-var W=800,H=300,B=262,T=26,N=28,iw=W/N;
+var W=1200,H=280,B=244,T=26,N=28,iw=W/N;
 var d=function(t){var g=function(m,s,a){return a*Math.exp(-Math.pow((t-m)/s,2))};return .16+g(.26,.1,.62)+g(.7,.12,.78)+g(.48,.2,.1)};
 var noise=[.22,-.2,.12,-.3,.26,-.12,.3,-.24,.14,-.28,.2,.08,-.3,.24,-.18,.3,-.1,.2,-.26,.12,-.22,.28,-.14,.18,-.3,.1,-.2,.16];
 var dm=[],a0=[],a1=[];

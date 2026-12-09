@@ -251,3 +251,10 @@ article p b{color:var(--ink);font-weight:700}
 .abt .ab-lead{text-wrap:balance}
 .hero .lead b{white-space:nowrap}
 .hero .lead2{max-width:44em;font-size:clamp(19px,2.2vw,24px)}.hero .lead2 b{white-space:nowrap;color:var(--mint)}
+/* v17 */
+.hero h1 .g{color:var(--mint)}
+.chain{list-style:none;padding:0;margin:4px 0 34px;display:flex;flex-wrap:wrap;align-items:center;gap:10px 0;counter-reset:none}
+.chain li{font:700 clamp(19px,2.2vw,26px)/1.1 var(--d);letter-spacing:-.02em;color:#fff;display:flex;align-items:center}
+.chain li:not(:last-child)::after{content:"→";margin:0 14px;color:var(--mint);font-weight:800}
+.chain li.win{background:var(--mint);color:var(--ink);padding:10px 16px;border-radius:999px;font-weight:800}
+@media(max-width:600px){.chain{flex-direction:column;align-items:flex-start;gap:6px}.chain li:not(:last-child)::after{content:"↓";margin:0 0 0 10px}}

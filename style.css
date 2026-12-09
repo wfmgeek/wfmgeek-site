@@ -251,3 +251,4 @@ article p b{color:var(--ink);font-weight:700}
 .abt .ab-lead{text-wrap:balance}
 @media(min-width:700px){.who .portrait{position:sticky;top:28px}}
 .hero .lead b{white-space:nowrap}
+.hero .lead2{max-width:44em;font-size:clamp(19px,2.2vw,24px)}.hero .lead2 b{white-space:nowrap;color:var(--mint)}

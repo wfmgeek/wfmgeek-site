@@ -52,17 +52,17 @@ h2{font:700 clamp(30px,5vw,48px)/1.05 var(--d);letter-spacing:-.03em;margin:0 0 
 .hurts li:last-child{border-bottom:1px solid var(--line)}
 .hurts li::before{content:"";flex:none;width:10px;height:10px;border-radius:50%;background:var(--coral);transform:translateY(-1px)}
 
-.offer{display:grid;gap:10px 28px;padding:30px 0;border-top:2px solid var(--ink)}
-.offer:last-child{border-bottom:2px solid var(--ink)}
+.offers{display:grid;gap:20px}
+.offer{display:flex;flex-direction:column;gap:14px;padding:30px 28px 32px;background:#fff;border:1.5px solid var(--line);border-top:6px solid var(--violet);border-radius:22px;--ac:var(--violet)}
+.offer:nth-child(2){border-top-color:var(--coral);--ac:var(--coral)}.offer:nth-child(3){border-top-color:var(--mint);--ac:var(--mint)}
 .offer svg{width:56px;height:56px}
-.offer h3{font:700 clamp(26px,3.6vw,36px)/1.1 var(--d);letter-spacing:-.025em;margin:0;color:var(--ink)}
+.offer h3{font:700 clamp(26px,2.6vw,32px)/1.1 var(--d);letter-spacing:-.025em;margin:4px 0 0;color:var(--ink)}
 .offer p{margin:0;color:var(--mute);max-width:36em}
-.od p{color:var(--text);font-size:18px;line-height:1.5}
-.od ul{list-style:none;margin:16px 0 0;padding:0;display:grid;gap:10px}
+.od p{color:var(--text);font-size:18px;line-height:1.5;padding-bottom:16px;border-bottom:1.5px solid var(--line)}
+.od ul{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:10px}
 .od li{position:relative;padding-left:26px;color:var(--mute);font-size:16.5px;line-height:1.5}
-.od li::before{content:"";position:absolute;left:0;top:.62em;width:12px;height:12px;border-radius:4px;background:var(--violet)}
-.offer:nth-child(3) .od li::before{background:var(--coral)}.offer:nth-child(4) .od li::before{background:var(--mint)}
-@media(min-width:760px){.offer{grid-template-columns:72px 1fr 1.2fr;align-items:start}}
+.od li::before{content:"";position:absolute;left:0;top:.5em;width:12px;height:12px;border-radius:4px;background:var(--ac)}
+@media(min-width:900px){.offers{grid-template-columns:repeat(3,1fr);gap:22px}}
 
 .steps{display:grid;gap:18px;list-style:none;padding:0;margin:0;counter-reset:s}
 .steps li{counter-increment:s;background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px 22px 24px}
